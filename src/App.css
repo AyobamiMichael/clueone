@@ -1,0 +1,4 @@
+/* Legacy CRA starter styles intentionally neutralised. The live site is styled in index.css. */
+.App{min-height:100vh;}
+.App-header{background:transparent;color:inherit;}
+.App-link{color:var(--blue-mid,#2f75ad);}
